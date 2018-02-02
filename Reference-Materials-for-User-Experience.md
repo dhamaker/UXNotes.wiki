@@ -1,7 +1,6 @@
-# User Experience Reference Material
 > Things user experience managers should be familiar with.
 
-## Technical Standards
+# Technical Standards
 * [HTML 5.2 (REC)](https://www.w3.org/TR/html5/)
 * [CSS (various)](https://www.w3.org/Style/CSS/Overview.en.html)
 * [Activity Streams 2.0 (REC)](https://www.w3.org/TR/activitystreams-core/)
@@ -15,7 +14,7 @@
 * [Uniform Resource Identifier (URI): Generic Syntax](https://tools.ietf.org/html/rfc3986)
 * [REST Resource Naming Guide](https://restfulapi.net/resource-naming/)
 
-## Web Guidelines
+# Web Guidelines
 * [Web Content Accessibility Guidelines (WCAG 2.0)](https://www.w3.org/TR/WCAG20/)
 * [Understanding WCAG 2.0](https://www.w3.org/TR/UNDERSTANDING-WCAG20/)
 A guide to understanding and implementing Web Content Accessibility Guidelines 2.0
@@ -28,7 +27,7 @@ Techniques and Failures for Web Content Accessibility Guidelines 2.0
 * [OWASP Secure Coding Practices](https://www.owasp.org/images/0/08/OWASP_SCP_Quick_Reference_Guide_v2.pdf)
 * [OWASP Secure Coding Cheatsheet](https://www.owasp.org/index.php/Secure_Coding_Cheat_Sheet)
 
-## Web Regulations
+# Web Regulations
 * California Online Privacy Protection Act (CalOPPA)
 * Children's Online Privacy Protection Act (COPPA)
 * HIPAA Marketing and Privacy Rule
